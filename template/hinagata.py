@@ -28,7 +28,8 @@ def chmax(a, b):
 
 # main()関数 :記述部分
 def solve():
-    print("hello world!")
+
+    
     pass
 
 
